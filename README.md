@@ -38,25 +38,6 @@ flowchart TD
 - Reinforcement Learning
 - Q-Learning
 
-## 🚀 Getting Started
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/YOUR_USERNAME/tic-tac-toe-rl-agent.git
-```
-
-**2. Install Jupyter Notebook**
-
-```bash
-pip install notebook
-```
-
-**3. Open the notebook**
-
-```bash
-jupyter notebook
-```
 
 **4. Run the project**
 
@@ -87,7 +68,3 @@ It learns to select better moves by maximizing cumulative rewards.
 - Deep Q-Learning implementation.
 
 ---
-
-⭐ **If you find this project interesting, consider giving it a star!**
-
-**Author:** YOUR NAME
